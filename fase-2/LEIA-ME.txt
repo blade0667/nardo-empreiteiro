@@ -1,0 +1,5 @@
+FASE 2 (próxima etapa)
+
+site/                 site de uma página (pronto em rascunho, aguarda fotos reais)
+../index.html         media kit completo (status, posts de Instagram, calendário, adesivo do carro)
+Pendente: fotos das obras, medidas do vidro do Palio, confirmar serviços e cidades.

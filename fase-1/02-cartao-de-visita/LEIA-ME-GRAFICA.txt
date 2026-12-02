@@ -1,0 +1,16 @@
+CARTÃO DE VISITA · NARDO EMPREITEIRO
+
+Formato final: 90 x 50 mm · arquivos com 3 mm de sangria (96 x 56 mm) · sem marcas de corte
+Papel sugerido: couché 300 g ou Supremo 350 g, 4x4 cores, laminação fosca nos dois lados
+Quantidade sugerida: 250 ou 500
+
+Arquivos:
+  cartao-frente.pdf                        frente SEM o nome NARDO (ele vai em hot stamping)
+  cartao-faca-hot-stamping-dourado.pdf     faca do dourado: 100% preto = área do hot stamping
+  cartao-faca-resina.pdf                   faca da resina / verniz 3D: 100% preto = símbolo da casa
+  cartao-verso.pdf                         verso
+  cartao-frente-sem-hot-stamping.pdf       use SE a gráfica não fizer hot stamping (NARDO impresso em dourado chapado)
+
+Cores em RGB: converter para CMYK (perfil Coated FOGRA39 ou o da gráfica) e enviar prova.
+Laranja #F07F1A ≈ CMYK 0 60 95 0 · Marinho #141C47 ≈ CMYK 100 90 30 40
+Textos e QR code a pelo menos 5 mm da linha de corte. QR code com 16 mm (testado, abre o WhatsApp).

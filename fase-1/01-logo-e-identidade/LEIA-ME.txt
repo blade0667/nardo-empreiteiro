@@ -1,0 +1,12 @@
+LOGO NARDO EMPREITEIRO (Casa-N)
+
+simbolo-*      só o símbolo (perfil do WhatsApp/Instagram, bordado, carimbo)
+horizontal-*   logo principal (cartão, site, orçamento, fachada)
+empilhado-*    logo em pé (camiseta, adesivo quadrado)
+selo-*         selo em forma de casa (uniforme, carro, carimbo)
+simbolo-pequeno*  versão engrossada para tamanhos abaixo de 24 px
+
+Sufixos: -cor (fundo claro), -marinho (fundo azul), -laranja (fundo laranja), -preto e -branco (uma cor).
+png/      versões em alta resolução
+icones/   favicon e ícones de app
+guia-da-marca.pdf  cores, fontes, área de proteção, tamanho mínimo e o que não fazer

@@ -1,4 +1,7 @@
 node_modules/
-out/
 __pycache__/
 *.log
+fontes/impressos/saida/
+fontes/impressos/chk-*.png
+fontes/site/index.html
+fontes/stories/out/

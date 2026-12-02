@@ -6,7 +6,7 @@ def st(s,var): return s.replace('fill="VAR"',f'style="fill:var({var},currentColo
 def defs():
     mkV=sym('ROOFV','NV').replace('fill="NV"','style="fill:var(--mk-n,currentColor)"').replace('fill="ROOFV"','style="fill:var(--mk-roof,currentColor)"')
     return f'''<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<linearGradient id="goldg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9C7A32"/><stop offset=".35" stop-color="#E9D08C"/><stop offset=".6" stop-color="#B58D3E"/><stop offset=".8" stop-color="#F3DE9F"/><stop offset="1" stop-color="#A8843A"/></linearGradient>
+<linearGradient id="goldg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="414" y2="100"><stop offset="0" stop-color="#9C7A32"/><stop offset=".35" stop-color="#E9D08C"/><stop offset=".6" stop-color="#B58D3E"/><stop offset=".8" stop-color="#F3DE9F"/><stop offset="1" stop-color="#A8843A"/></linearGradient>
 <symbol id="mk" viewBox="0 0 256 256">{mkV}</symbol>
 <symbol id="wm" viewBox="0 0 414 100">{st(wm('VAR'),'--wm')}</symbol>
 <symbol id="emp" viewBox="0 0 414 26">{st(sub('EMPREITEIRO','VAR',414),'--emp')}</symbol>

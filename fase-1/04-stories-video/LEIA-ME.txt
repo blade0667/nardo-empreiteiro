@@ -1,0 +1,8 @@
+STORIES ANIMADOS · 1080 x 1920 · 13 s · MP4 (H.264) · sem som
+
+StoryReforma.mp4   anúncio padrão: "Vai reformar?" + serviços + WhatsApp e QR
+StoryFimDeAno.mp4  fim de ano: obrigado + boas festas + agenda de janeiro aberta
+
+WhatsApp: Status > Adicionar > escolher o vídeo.
+Instagram: Stories > escolher o vídeo (dá para pôr música do próprio Instagram).
+Para editar: fontes/stories (Remotion) -> npm install -> npx remotion studio
