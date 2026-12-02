@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nardo Empreiteiro · Reformas e construção na Região dos Lagos</title>
+<meta name="description" content="Reformas, alvenaria, reboco, pisos, revestimentos e telhado em toda a Região dos Lagos. Orçamento sem compromisso pelo WhatsApp (22) 99727-7332.">
+<meta name="theme-color" content="#141C47">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20256%20256%22%3E%3Crect%20width%3D%22256%22%20height%3D%22256%22%20rx%3D%2248%22%20fill%3D%22%23141C47%22/%3E%3Cg%20transform%3D%22translate%2828%2028%29%20scale%28.78%29%22%3E%3Cpath%20fill%3D%22%23FFFFFF%22%20d%3D%22M46%2C156H92V244H46Z%22/%3E%3Cpath%20fill%3D%22%23FFFFFF%22%20d%3D%22M46%2C156H104L210%2C244H152Z%22/%3E%3Cpath%20fill%3D%22%23F07F1A%22%20d%3D%22M128%2C12L250%2C134H196L128%2C66L60%2C134H6Z%22/%3E%3Cpath%20fill%3D%22%23F07F1A%22%20d%3D%22M164%2C40H210V244H164Z%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{
+  --laranja:#F07F1A;--laranja-esc:#C9620A;--marinho:#141C47;--marinho-2:#1E2A63;--cal:#F6F3EE;--tinta:#1A1D2B;--cinza:#5E6274;--linha:#DDD8CF;
+  --f-d:"Barlow Condensed","Arial Narrow",Arial,sans-serif;--f-b:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;--f-m:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  --ease:cubic-bezier(.05,.7,.1,1);--peso:cubic-bezier(.3,0,.2,1);
+  --g:max(20px,env(safe-area-inset-left,0px));
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cal);color:var(--tinta);font:400 17px/1.6 var(--f-b);-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:inherit}
+.w{max-width:1160px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-d);text-transform:uppercase;line-height:.95;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:800}
+h3{font-size:1.5rem;font-weight:700;letter-spacing:.01em}
+p{margin:0}
+.cota{display:flex;align-items:center;gap:12px;font:500 .75rem/1 var(--f-m);letter-spacing:.14em;text-transform:uppercase;color:var(--laranja-esc)}
+.cota::before{content:"";width:28px;height:9px;border-left:1.5px solid currentColor;border-right:1.5px solid currentColor;background:linear-gradient(currentColor,currentColor) center/100% 1.5px no-repeat}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 1.15rem/1 var(--f-d);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:16px 22px;border-radius:4px;border:0;cursor:pointer;transition:transform .2s var(--ease),background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,.nav a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
+.btn-l{background:var(--laranja);color:#fff}
+.btn-l:hover{background:var(--laranja-esc)}
+.btn-o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.4)}
+.btn svg{width:20px;height:20px;fill:currentColor}
+
+/* header */
+header.top{position:sticky;top:0;z-index:20;background:rgba(20,28,71,.92);backdrop-filter:blur(8px);padding-top:env(safe-area-inset-top,0px)}
+header.top .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:block;width:150px;height:auto}
+.nav{display:flex;gap:26px;align-items:center}
+.nav a{color:#C4C8E2;text-decoration:none;font:600 1rem/1 var(--f-d);letter-spacing:.08em;text-transform:uppercase}
+.nav a:hover{color:#fff}
+.nav .btn{padding:11px 16px;font-size:1rem;color:#fff}
+@media (max-width:820px){.nav a:not(.btn){display:none}}
+
+/* hero */
+.hero{background:var(--marinho);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:36px 36px}
+.hero .w{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:72px 84px}
+.hero h1{font-size:clamp(3.4rem,9vw,7rem);font-weight:800;letter-spacing:-.005em}
+.hero h1 em{font-style:normal;color:var(--laranja)}
+.hero .lead{color:#C4C8E2;font-size:1.15rem;max-width:46ch;margin-top:22px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero .cota{color:var(--laranja);margin-bottom:22px}
+.hero-mark{display:grid;justify-items:center}
+.hero-mark svg{width:100%;max-width:400px;height:auto;overflow:visible}
+.selo-flut{position:absolute;right:max(20px,env(safe-area-inset-right,0px));bottom:-46px;width:120px;height:120px;transform:rotate(-6deg);z-index:2}
+@media (max-width:860px){.hero .w{grid-template-columns:1fr;padding-block:48px 72px}.hero-mark{order:-1}.hero-mark svg{max-width:240px}.selo-flut{display:none}}
+
+/* faixa */
+.faixa{background:var(--laranja);color:var(--marinho);overflow:hidden;white-space:nowrap;font:800 1.5rem/1 var(--f-d);text-transform:uppercase;letter-spacing:.04em}
+.faixa .trilho{display:inline-flex;gap:40px;padding:16px 0;animation:corre 30s linear infinite}
+.faixa span{display:inline-flex;align-items:center;gap:40px}
+.faixa span::after{content:"";width:10px;height:10px;background:var(--marinho);transform:rotate(45deg)}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+section{padding-block:96px}
+.head{display:grid;gap:16px;margin-bottom:44px;max-width:760px}
+.head p{color:var(--cinza);font-size:1.1rem}
+
+/* serviços */
+.servicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--linha);border:2px solid var(--linha)}
+.svc{background:var(--cal);padding:30px 26px 34px;display:grid;gap:12px;align-content:start;position:relative;transition:background .25s}
+.svc:hover{background:#fff}
+.svc .n{font:500 .75rem/1 var(--f-m);color:var(--laranja-esc);letter-spacing:.1em}
+.svc p{color:var(--cinza);font-size:1rem}
+.svc i{display:block;width:46px;height:46px}
+.svc i svg{width:46px;height:46px;stroke:var(--marinho);stroke-width:2.4;fill:none;stroke-linecap:square}
+@media (max-width:900px){.servicos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.servicos{grid-template-columns:1fr}}
+
+/* processo */
+.proc{background:var(--marinho);color:#fff}
+.proc .head p{color:#C4C8E2}
+.proc .cota{color:var(--laranja)}
+.etapas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;position:relative;counter-reset:e}
+.etapas::before{content:"";position:absolute;left:0;right:0;top:26px;height:2px;background:rgba(255,255,255,.18)}
+.etapas .linha{position:absolute;left:0;top:26px;height:2px;background:var(--laranja);width:var(--p,0%);transition:width .1s linear}
+.etapa{position:relative;padding-right:20px;display:grid;gap:10px}
+.etapa b{width:54px;height:54px;border-radius:50%;background:var(--marinho);border:2px solid var(--laranja);display:grid;place-items:center;font:800 1.5rem/1 var(--f-d);color:var(--laranja);position:relative}
+.etapa h3{font-size:1.3rem;margin-top:8px}
+.etapa p{color:#C4C8E2;font-size:.98rem}
+@media (max-width:900px){.etapas{grid-template-columns:1fr;gap:26px}.etapas::before,.etapas .linha{display:none}.etapa{grid-template-columns:54px 1fr;column-gap:16px}.etapa b{grid-row:span 2}.etapa h3{margin-top:4px}}
+
+/* obras */
+.obras{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:22px}
+.ba{position:relative;aspect-ratio:4/3;border-radius:6px;overflow:hidden;--x:50%;background:#ddd;user-select:none}
+.ba .lado{position:absolute;inset:0;display:grid;place-items:center;font:500 .85rem/1.4 var(--f-m);text-align:center;padding:20px}
+.ba .antes{background:repeating-linear-gradient(135deg,#C9C2B6 0 14px,#D5CFC4 14px 28px);color:#5E6274}
+.ba .depois{background:repeating-linear-gradient(135deg,#F59A45 0 14px,#F3A660 14px 28px);color:var(--marinho);clip-path:inset(0 0 0 var(--x))}
+.ba .tag{position:absolute;top:14px;font:700 1rem/1 var(--f-d);letter-spacing:.1em;padding:7px 10px;border-radius:2px;z-index:2}
+.ba .tag.a{left:14px;background:var(--marinho);color:#fff}.ba .tag.d{right:14px;background:#fff;color:var(--marinho)}
+.ba .barra{position:absolute;top:0;bottom:0;left:var(--x);width:3px;background:#fff;transform:translateX(-50%);z-index:2;pointer-events:none}
+.ba .barra::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:#fff;color:var(--marinho);display:grid;place-items:center;font-size:20px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:3;margin:0}
+.obra-lado{display:grid;gap:22px;grid-template-rows:1fr 1fr}
+.foto{border-radius:6px;background:repeating-linear-gradient(135deg,#E4DED3 0 14px,#ECE7DE 14px 28px);display:grid;place-items:center;font:500 .85rem/1.4 var(--f-m);color:var(--cinza);text-align:center;padding:20px;min-height:180px}
+.legenda{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font:500 .8rem/1.3 var(--f-m);color:var(--cinza);letter-spacing:.04em;flex-wrap:wrap}
+@media (max-width:860px){.obras{grid-template-columns:1fr}.obra-lado{grid-template-rows:none;grid-template-columns:1fr 1fr}}
+
+/* atendimento */
+.area{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.cidades{display:flex;flex-wrap:wrap;gap:10px}
+.cidades span{font:700 1.2rem/1 var(--f-d);text-transform:uppercase;letter-spacing:.04em;padding:12px 16px;border:2px solid var(--marinho);border-radius:3px}
+.cidades span:first-child{background:var(--marinho);color:#fff}
+.sobre{background:#fff;border-radius:6px;padding:34px;display:grid;gap:16px;border:1px solid var(--linha)}
+.sobre p{color:var(--cinza)}
+.sobre .assin{display:flex;align-items:center;gap:14px;margin-top:8px}
+.sobre .assin svg{width:56px;height:56px}
+.sobre .assin b{font:800 1.4rem/1 var(--f-d);text-transform:uppercase}
+.sobre .assin span{display:block;font:500 .78rem/1.3 var(--f-m);color:var(--cinza)}
+@media (max-width:860px){.area{grid-template-columns:1fr}}
+
+/* orçamento */
+.orc{background:var(--laranja);color:var(--marinho);position:relative;overflow:hidden}
+.orc .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:start}
+.orc .cota{color:var(--marinho)}
+.orc h2 em{font-style:normal;color:#fff}
+.orc .contatos{display:grid;gap:14px;margin-top:28px}
+.orc .contatos div{display:grid;gap:2px}
+.orc .contatos small{font:500 .72rem/1 var(--f-m);letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+.orc .contatos b{font:800 1.7rem/1.05 var(--f-d)}
+form.f{background:#fff;border-radius:6px;padding:28px;display:grid;gap:16px;box-shadow:0 20px 50px -24px rgba(20,28,71,.6)}
+.f label{display:grid;gap:6px;font:600 .8rem/1 var(--f-m);letter-spacing:.08em;text-transform:uppercase;color:var(--cinza)}
+.f input,.f select,.f textarea{font:500 1rem/1.4 var(--f-b);color:var(--tinta);border:1.5px solid var(--linha);border-radius:4px;padding:12px 14px;background:var(--cal);width:100%}
+.f textarea{min-height:96px;resize:vertical}
+.f .dois{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f .btn{justify-content:center;width:100%}
+.f .nota{font-size:.85rem;color:var(--cinza)}
+@media (max-width:860px){.orc .w{grid-template-columns:1fr}.f .dois{grid-template-columns:1fr}}
+
+footer{background:var(--marinho);color:#C4C8E2;padding-block:48px calc(48px + env(safe-area-inset-bottom,0px))}
+footer .w{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:center}
+footer .lk{display:flex;gap:22px;flex-wrap:wrap;font:600 1rem/1 var(--f-d);letter-spacing:.06em;text-transform:uppercase}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+footer small{display:block;font:500 .75rem/1.5 var(--f-m);margin-top:10px}
+
+.zap{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;width:62px;height:62px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 26px -8px rgba(0,0,0,.45);transition:transform .2s var(--ease)}
+.zap:hover{transform:scale(1.07)}
+.zap svg{width:32px;height:32px;fill:#fff}
+
+/* motion */
+@media (prefers-reduced-motion:no-preference){
+  .hm .h-nl,.hm .h-chim{transform-box:fill-box;transform-origin:50% 100%;animation:sobe .45s var(--ease) .2s both}
+  .hm .h-chim{animation-delay:.42s;animation-duration:.5s}
+  .hm .h-nd{transform-box:fill-box;animation:trava .45s var(--ease) .32s both}
+  .hm .h-roof{transform-box:fill-box;animation:telhado .65s var(--peso) .58s both}
+  .hm .h-dust{transform-box:fill-box;transform-origin:50% 50%;animation:poeira .5s var(--ease) 1.06s both}
+  .hm .hl{transform-box:fill-box;animation:letra .45s var(--ease) both;animation-delay:calc(.9s + var(--i) * 60ms)}
+  .hm .h-emp{animation:fade .45s var(--ease) 1.25s both}
+  .hero-txt > *{animation:letra .6s var(--ease) both}
+  .hero-txt > :nth-child(2){animation-delay:.08s}.hero-txt > :nth-child(3){animation-delay:.16s}.hero-txt > :nth-child(4){animation-delay:.24s}
+  .selo-flut{animation:carimbo .42s var(--peso) 1.5s both}
+  .rv{opacity:0;transform:translateY(26px);transition:opacity .6s var(--ease),transform .6s var(--ease);transition-delay:var(--d,0s)}
+  .rv.on{opacity:1;transform:none}
+  @keyframes sobe{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  @keyframes trava{from{transform:translate(-18%,-30%);opacity:0}to{transform:none;opacity:1}}
+  @keyframes telhado{0%{transform:translateY(-70%);opacity:0}55%{opacity:1}80%{transform:translateY(2%)}100%{transform:none}}
+  @keyframes poeira{0%{transform:scaleX(.2);opacity:0}40%{opacity:.6}100%{transform:scaleX(1);opacity:.35}}
+  @keyframes letra{from{transform:translateY(40%);opacity:0}to{transform:none;opacity:1}}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes carimbo{0%{transform:scale(1.35) rotate(-14deg);opacity:0}60%{transform:scale(.96) rotate(-5deg);opacity:1}100%{transform:scale(1) rotate(-6deg)}}
+}
+@media (prefers-reduced-motion:reduce){.faixa .trilho{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="goldg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9C7A32"/><stop offset=".35" stop-color="#E9D08C"/><stop offset=".6" stop-color="#B58D3E"/><stop offset=".8" stop-color="#F3DE9F"/><stop offset="1" stop-color="#A8843A"/></linearGradient>
+<symbol id="mk" viewBox="0 0 256 256"><path style="fill:var(--mk-n,currentColor)" d="M50,150H88V240H50Z"/><path style="fill:var(--mk-n,currentColor)" d="M50,150H100L206,240H156Z"/><path style="fill:var(--mk-roof,currentColor)" d="M128,16L246,134H204L128,58L52,134H10Z"/><path style="fill:var(--mk-roof,currentColor)" d="M168,34H206V240H168Z"/></symbol>
+<symbol id="wm" viewBox="0 0 414 100"><path style="fill:var(--wm,currentColor)" d="M0,0H24V100H0Z"/><path style="fill:var(--wm,currentColor)" d="M48,0H72V100H48Z"/><path style="fill:var(--wm,currentColor)" d="M0,0H26L72,100H46Z"/><path style="fill:var(--wm,currentColor)" transform="translate(82 0)" d="M0,100L30,0H54L84,100H60L42,40L24,100Z"/><path style="fill:var(--wm,currentColor)" transform="translate(82 0)" d="M24,66H60V84H24Z"/><path style="fill:var(--wm,currentColor)" fill-rule="evenodd" transform="translate(176 0)" d="M0,0H42A29,29 0 0 1 42,58H24V100H0Z M24,22H40A7,7 0 0 1 40,36H24Z"/><path style="fill:var(--wm,currentColor)" transform="translate(176 0)" d="M30,54H56L74,100H48Z"/><path style="fill:var(--wm,currentColor)" fill-rule="evenodd" transform="translate(260 0)" d="M0,0H40A32,32 0 0 1 72,32V68A32,32 0 0 1 40,100H0Z M24,22H36A12,12 0 0 1 48,34V66A12,12 0 0 1 36,78H24Z"/><path style="fill:var(--wm,currentColor)" fill-rule="evenodd" transform="translate(344 0)" d="M32,0H40A32,32 0 0 1 72,32V68A32,32 0 0 1 40,100H32A32,32 0 0 1 0,68V32A32,32 0 0 1 32,0Z M36,22A12,12 0 0 0 24,34V66A12,12 0 0 0 36,78A12,12 0 0 0 48,66V34A12,12 0 0 0 36,22Z"/></symbol>
+<symbol id="emp" viewBox="0 0 414 26"><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(0.00 0)" d="M0,0H18V6H0Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(0.00 0)" d="M0,0H6V26H0Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(0.00 0)" d="M0,10H15V16H0Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(0.00 0)" d="M0,20H18V26H0Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(41.20 0)" d="M0,0H6V26H0Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(41.20 0)" d="M18,0H24V26H18Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(41.20 0)" d="M0,0H6L15,18H9Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(41.20 0)" d="M24,0H18L9,18H15Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(88.40 0)" d="M0,0H10A8,8 0 0 1 10,16H6V26H0Z M6,5H10A3,3 0 0 1 10,11H6Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(129.60 0)" d="M0,0H10A8,8 0 0 1 10,16H6V26H0Z M6,5H10A3,3 0 0 1 10,11H6Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(129.60 0)" d="M8,14H14L19,26H13Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(171.80 0)" d="M0,0H18V6H0Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(171.80 0)" d="M0,0H6V26H0Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(171.80 0)" d="M0,10H15V16H0Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(171.80 0)" d="M0,20H18V26H0Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(213.00 0)" d="M0,0H6V26H0Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(242.20 0)" d="M0,0H18V6H0Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(242.20 0)" d="M6,0H12V26H6Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(283.40 0)" d="M0,0H18V6H0Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(283.40 0)" d="M0,0H6V26H0Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(283.40 0)" d="M0,10H15V16H0Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(283.40 0)" d="M0,20H18V26H0Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(324.60 0)" d="M0,0H6V26H0Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(353.80 0)" d="M0,0H10A8,8 0 0 1 10,16H6V26H0Z M6,5H10A3,3 0 0 1 10,11H6Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(353.80 0)" d="M8,14H14L19,26H13Z"/><path style="fill:var(--emp,currentColor)" fill-rule="evenodd" transform="translate(396.00 0)" d="M9,0A9,9 0 0 1 18,9V17A9,9 0 0 1 9,26A9,9 0 0 1 0,17V9A9,9 0 0 1 9,0Z M9,6A3,3 0 0 0 6,9V17A3,3 0 0 0 9,20A3,3 0 0 0 12,17V9A3,3 0 0 0 9,6Z"/></symbol>
+<symbol id="lock" viewBox="0 0 760 256"><use href="#mk" width="256" height="256"/><use href="#wm" x="292" y="52" width="447" height="108"/><use href="#emp" x="292" y="186" width="447" height="28"/></symbol>
+<symbol id="selo" viewBox="0 0 256 256"><path style="fill:var(--selo-frame,currentColor)" fill-rule="evenodd" d="M128,4L252,112V252H4V112Z M128,30L232,121V232H24V121Z"/><use href="#mk" x="83" y="58" width="90" height="90"/><use href="#wm" x="48" y="158" width="160" height="38.6"/><use href="#emp" x="48" y="204" width="160" height="10"/></symbol>
+<symbol id="zap" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm-3.2 5.2c.3 0 .5 0 .7.5l.9 2.1c.1.2 0 .4-.1.6l-.6.7c-.1.2-.2.3 0 .6.6 1 1.4 1.8 2.4 2.4.3.2.4.1.6 0l.8-.9c.2-.2.4-.2.6-.1l2 .9c.3.1.4.3.4.5 0 .9-.6 1.9-1.7 2.1-1 .2-2.3 0-4.3-1.3-2.2-1.5-3.5-3.6-3.7-4.6-.3-1.3.4-2.5 1.2-3 .2-.1.4-.5.8-.5z"/></symbol>
+</defs></svg>
+
+<header class="top">
+  <div class="w">
+    <a href="#inicio" aria-label="Nardo Empreiteiro, início"><svg class="brand" viewBox="0 0 760 256" style="--mk-roof:#F07F1A;--mk-n:#fff;--wm:#fff;--emp:#C4C8E2"><use href="#lock"/></svg></a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#servicos">Serviços</a><a href="#como">Como funciona</a><a href="#obras">Obras</a><a href="#area">Atendimento</a>
+      <a class="btn btn-l" href="#orcamento">Orçamento</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero" style="padding-block:0">
+  <div class="w">
+    <div class="hero-txt">
+      <span class="cota">Reformas · Região dos Lagos – RJ</span>
+      <h1>Vai reformar?<br><em>Mãos pra toda obra.</em></h1>
+      <p class="lead">Do contrapiso ao telhado, o Nardo cuida da sua obra do orçamento à entrega, com a casa limpa no final.</p>
+      <div class="cta">
+        <a class="btn btn-l" href="https://wa.me/5522997277332?text=Ol%C3%A1%20Nardo%2C%20quero%20um%20or%C3%A7amento" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#zap"/></svg>Chamar no WhatsApp</a>
+        <a class="btn btn-o" href="#obras">Ver obras</a>
+      </div>
+    </div>
+    <div class="hero-mark"><svg class="hm" viewBox="0 0 414 440" role="img" aria-label="Nardo Empreiteiro"><g transform="translate(79 0)"><rect class="h-dust" x="20" y="242" width="216" height="5" fill="#F07F1A" opacity=".35"/><path class="h-nl" fill="#FFFFFF" d="M50,150H88V240H50Z"/><path class="h-nd" fill="#FFFFFF" d="M50,150H100L206,240H156Z"/><path class="h-chim" fill="#F07F1A" d="M168,34H206V240H168Z"/><path class="h-roof" fill="#F07F1A" d="M128,16L246,134H204L128,58L52,134H10Z"/></g><g transform="translate(0 286)"><g class="hl" style="--i:0"><path fill="#FFFFFF" d="M0,0H24V100H0Z"/><path fill="#FFFFFF" d="M48,0H72V100H48Z"/><path fill="#FFFFFF" d="M0,0H26L72,100H46Z"/></g><g class="hl" style="--i:1"><path fill="#FFFFFF" transform="translate(82 0)" d="M0,100L30,0H54L84,100H60L42,40L24,100Z"/><path fill="#FFFFFF" transform="translate(82 0)" d="M24,66H60V84H24Z"/></g><g class="hl" style="--i:2"><path fill="#FFFFFF" fill-rule="evenodd" transform="translate(176 0)" d="M0,0H42A29,29 0 0 1 42,58H24V100H0Z M24,22H40A7,7 0 0 1 40,36H24Z"/><path fill="#FFFFFF" transform="translate(176 0)" d="M30,54H56L74,100H48Z"/></g><g class="hl" style="--i:3"><path fill="#FFFFFF" fill-rule="evenodd" transform="translate(260 0)" d="M0,0H40A32,32 0 0 1 72,32V68A32,32 0 0 1 40,100H0Z M24,22H36A12,12 0 0 1 48,34V66A12,12 0 0 1 36,78H24Z"/></g><g class="hl" style="--i:4"><path fill="#FFFFFF" fill-rule="evenodd" transform="translate(344 0)" d="M32,0H40A32,32 0 0 1 72,32V68A32,32 0 0 1 40,100H32A32,32 0 0 1 0,68V32A32,32 0 0 1 32,0Z M36,22A12,12 0 0 0 24,34V66A12,12 0 0 0 36,78A12,12 0 0 0 48,66V34A12,12 0 0 0 36,22Z"/></g></g><g class="h-emp" transform="translate(0 410)"><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(0.00 0)" d="M0,0H18V6H0Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(0.00 0)" d="M0,0H6V26H0Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(0.00 0)" d="M0,10H15V16H0Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(0.00 0)" d="M0,20H18V26H0Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(41.20 0)" d="M0,0H6V26H0Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(41.20 0)" d="M18,0H24V26H18Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(41.20 0)" d="M0,0H6L15,18H9Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(41.20 0)" d="M24,0H18L9,18H15Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(88.40 0)" d="M0,0H10A8,8 0 0 1 10,16H6V26H0Z M6,5H10A3,3 0 0 1 10,11H6Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(129.60 0)" d="M0,0H10A8,8 0 0 1 10,16H6V26H0Z M6,5H10A3,3 0 0 1 10,11H6Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(129.60 0)" d="M8,14H14L19,26H13Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(171.80 0)" d="M0,0H18V6H0Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(171.80 0)" d="M0,0H6V26H0Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(171.80 0)" d="M0,10H15V16H0Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(171.80 0)" d="M0,20H18V26H0Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(213.00 0)" d="M0,0H6V26H0Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(242.20 0)" d="M0,0H18V6H0Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(242.20 0)" d="M6,0H12V26H6Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(283.40 0)" d="M0,0H18V6H0Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(283.40 0)" d="M0,0H6V26H0Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(283.40 0)" d="M0,10H15V16H0Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(283.40 0)" d="M0,20H18V26H0Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(324.60 0)" d="M0,0H6V26H0Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(353.80 0)" d="M0,0H10A8,8 0 0 1 10,16H6V26H0Z M6,5H10A3,3 0 0 1 10,11H6Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(353.80 0)" d="M8,14H14L19,26H13Z"/><path fill="#C4C8E2" fill-rule="evenodd" transform="translate(396.00 0)" d="M9,0A9,9 0 0 1 18,9V17A9,9 0 0 1 9,26A9,9 0 0 1 0,17V9A9,9 0 0 1 9,0Z M9,6A3,3 0 0 0 6,9V17A3,3 0 0 0 9,20A3,3 0 0 0 12,17V9A3,3 0 0 0 9,6Z"/></g></svg></div>
+  </div>
+  <svg class="selo-flut" viewBox="0 0 256 256" style="--selo-frame:#F07F1A;--mk-roof:#F07F1A;--mk-n:#fff;--wm:#fff;--emp:#C4C8E2" aria-hidden="true"><use href="#selo"/></svg>
+</section>
+
+<div class="faixa" aria-hidden="true"><div class="trilho">
+  <span>Reformas</span><span>Alvenaria</span><span>Reboco</span><span>Contrapiso</span><span>Pisos</span><span>Revestimentos</span><span>Telhado</span><span>Ampliações</span>
+  <span>Reformas</span><span>Alvenaria</span><span>Reboco</span><span>Contrapiso</span><span>Pisos</span><span>Revestimentos</span><span>Telhado</span><span>Ampliações</span>
+</div></div>
+
+<section id="servicos">
+  <div class="w">
+    <div class="head rv"><span class="cota">Serviços</span><h2>Da fundação ao acabamento</h2><p>Uma pessoa responsável pela obra inteira. Você não precisa coordenar pedreiro, azulejista e telhadista separados.</p></div>
+    <div class="servicos">
+      <div class="svc rv"><i><svg viewBox="0 0 48 48"><path d="M6 22 24 8l18 14M12 18v24h24V18"/><path d="M20 42V30h8v12"/></svg></i><span class="n">01</span><h3>Reformas completas</h3><p>Casa, apartamento ou loja. Planejamento, demolição, obra e entrega.</p></div>
+      <div class="svc rv" style="--d:.06s"><i><svg viewBox="0 0 48 48"><path d="M4 12h18v8H4zM26 12h18v8H26zM14 24h20v8H14zM4 24h6v8H4zM38 24h6v8h-6zM4 36h18v8H4zM26 36h18v8H26z"/></svg></i><span class="n">02</span><h3>Alvenaria e ampliação</h3><p>Paredes, muros, puxadinhos, segundo andar e fechamento de área.</p></div>
+      <div class="svc rv" style="--d:.12s"><i><svg viewBox="0 0 48 48"><path d="M8 40 30 18M26 14l8 8 8-8-8-8zM6 42h10"/></svg></i><span class="n">03</span><h3>Reboco e contrapiso</h3><p>Parede no prumo e piso nivelado, a base de qualquer acabamento.</p></div>
+      <div class="svc rv"><i><svg viewBox="0 0 48 48"><path d="M6 6h16v16H6zM26 6h16v16H26zM6 26h16v16H6zM26 26h16v16H26z"/></svg></i><span class="n">04</span><h3>Pisos e revestimentos</h3><p>Porcelanato, cerâmica e revestimento de banheiro, cozinha e área externa.</p></div>
+      <div class="svc rv" style="--d:.06s"><i><svg viewBox="0 0 48 48"><path d="M4 26 24 8l20 18M10 24l14-12 14 12M14 30l10-8 10 8"/></svg></i><span class="n">05</span><h3>Telhado e laje</h3><p>Troca de telhas, madeiramento, calhas e impermeabilização.</p></div>
+      <div class="svc rv" style="--d:.12s"><i><svg viewBox="0 0 48 48"><path d="M10 6h28v12H10zM24 18v8M20 26h8v16h-8z"/></svg></i><span class="n">06</span><h3>Acabamento e pintura</h3><p>Massa, pintura, rodapé e os detalhes que fazem a obra parecer pronta.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="proc" id="como">
+  <div class="w">
+    <div class="head rv"><span class="cota">Como funciona</span><h2>Sem surpresa no meio da obra</h2><p>Tudo combinado antes de começar: o que vai ser feito, quanto custa e quanto tempo leva.</p></div>
+    <div class="etapas" id="etapas"><div class="linha"></div>
+      <div class="etapa rv"><b>1</b><h3>Chama no WhatsApp</h3><p>Conta o que quer fazer e manda umas fotos do local.</p></div>
+      <div class="etapa rv" style="--d:.06s"><b>2</b><h3>Visita e medição</h3><p>O Nardo vai até a obra, mede e tira as dúvidas.</p></div>
+      <div class="etapa rv" style="--d:.12s"><b>3</b><h3>Orçamento fechado</h3><p>Serviço, material, valor e prazo por escrito.</p></div>
+      <div class="etapa rv" style="--d:.18s"><b>4</b><h3>Mão na obra</h3><p>Fotos do andamento para você acompanhar de longe.</p></div>
+      <div class="etapa rv" style="--d:.24s"><b>5</b><h3>Entrega limpa</h3><p>Vistoria junto com você e a casa limpa para usar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="obras">
+  <div class="w">
+    <div class="head rv"><span class="cota">Obras</span><h2>Antes e depois</h2><p>Arraste a barra para comparar.</p></div>
+    <div class="obras">
+      <div class="rv">
+        <div class="ba" id="ba">
+          <div class="lado antes">FOTO ANTES<br>(enviar pelo WhatsApp)</div>
+          <div class="lado depois">FOTO DEPOIS<br>mesmo ângulo</div>
+          <span class="tag a">ANTES</span><span class="tag d">DEPOIS</span>
+          <div class="barra"></div>
+          <input type="range" min="0" max="100" value="50" id="ba-range" aria-label="Comparar antes e depois">
+        </div>
+        <div class="legenda"><span>Banheiro completo · Cabo Frio</span><span>exemplo · trocar pela obra real</span></div>
+      </div>
+      <div class="obra-lado">
+        <div class="foto rv" style="--d:.06s">FOTO · obra em andamento</div>
+        <div class="foto rv" style="--d:.12s">FOTO · detalhe de acabamento</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="area" style="padding-top:0">
+  <div class="w area">
+    <div class="rv">
+      <span class="cota">Atendimento</span>
+      <h2 style="margin:16px 0 26px">Toda a Região dos Lagos</h2>
+      <div class="cidades"><span>Cabo Frio</span><span>Búzios</span><span>Arraial do Cabo</span><span>São Pedro da Aldeia</span><span>Iguaba Grande</span><span>Araruama</span><span>Saquarema</span></div>
+    </div>
+    <div class="sobre rv" style="--d:.08s">
+      <h3>Quem cuida da sua obra</h3>
+      <p>Edinardo Pereira, o Nardo, é empreiteiro na Região dos Lagos. Ele acompanha cada obra de perto, do primeiro tijolo à entrega, e responde pessoalmente no WhatsApp.</p>
+      <div class="assin"><svg viewBox="0 0 256 256" style="--mk-roof:#F07F1A;--mk-n:#141C47"><use href="#mk"/></svg><div><b>Nardo Empreiteiro</b><span>@nardo_empreiteiro · Facebook: Edinardo Pereira</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="orc" id="orcamento">
+  <div class="w">
+    <div class="rv">
+      <span class="cota">Orçamento sem compromisso</span>
+      <h2 style="margin-top:16px">Conta pra gente <em>o que vai fazer</em></h2>
+      <div class="contatos">
+        <div><small>WhatsApp</small><b>(22) 99727-7332</b></div>
+        <div><small>Instagram</small><b>@nardo_empreiteiro</b></div>
+        <div><small>Facebook</small><b>Edinardo Pereira</b></div>
+      </div>
+    </div>
+    <form class="f rv" id="form" style="--d:.08s" novalidate>
+      <div class="dois">
+        <label for="nome">Seu nome<input id="nome" name="nome" autocomplete="given-name" required placeholder="Maria"></label>
+        <label for="cidade">Cidade<select id="cidade" name="cidade"><option>Cabo Frio</option><option>Búzios</option><option>Arraial do Cabo</option><option>São Pedro da Aldeia</option><option>Iguaba Grande</option><option>Araruama</option><option>Saquarema</option><option>Outra</option></select></label>
+      </div>
+      <label for="servico">Serviço<select id="servico" name="servico"><option>Reforma completa</option><option>Alvenaria / ampliação</option><option>Reboco / contrapiso</option><option>Pisos e revestimentos</option><option>Telhado / laje</option><option>Acabamento / pintura</option><option>Outro</option></select></label>
+      <label for="msg">Conte um pouco<textarea id="msg" name="msg" placeholder="Ex.: trocar o piso da sala, uns 20 m²"></textarea></label>
+      <button class="btn btn-l" type="submit"><svg viewBox="0 0 24 24"><use href="#zap"/></svg>Enviar pelo WhatsApp</button>
+      <p class="nota">Abre o WhatsApp com a mensagem pronta. Nada fica guardado no site.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="w">
+    <div><svg viewBox="0 0 760 256" style="width:190px;height:auto;--mk-roof:#F07F1A;--mk-n:#fff;--wm:#fff;--emp:#C4C8E2"><use href="#lock"/></svg><small>Mãos pra toda obra · Região dos Lagos – RJ</small></div>
+    <div class="lk"><a href="https://wa.me/5522997277332" target="_blank" rel="noopener">WhatsApp</a><a href="https://instagram.com/nardo_empreiteiro" target="_blank" rel="noopener">Instagram</a><a href="#orcamento">Orçamento</a></div>
+  </div>
+</footer>
+
+<a class="zap" href="https://wa.me/5522997277332?text=Ol%C3%A1%20Nardo%2C%20quero%20um%20or%C3%A7amento" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><use href="#zap"/></svg></a>
+
+<script>
+(function(){
+  var rm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('.rv');
+  if (rm || !('IntersectionObserver' in window)) { els.forEach(function(e){ e.classList.add('on'); }); }
+  else {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); } }); }, {threshold:.15, rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){ io.observe(e); });
+  }
+  // linha do processo acompanha o scroll
+  var et = document.getElementById('etapas'), ln = et && et.querySelector('.linha');
+  function prog(){ if(!et) return; var r = et.getBoundingClientRect(), vh = innerHeight; var p = Math.min(1, Math.max(0, (vh*.85 - r.top) / (r.height + vh*.35))); ln.style.setProperty('--p', (p*100).toFixed(1)+'%'); ln.style.width = (p*100).toFixed(1)+'%'; }
+  addEventListener('scroll', prog, {passive:true}); prog();
+  // antes e depois
+  var ba = document.getElementById('ba'), rg = document.getElementById('ba-range');
+  if (ba && rg) rg.addEventListener('input', function(){ ba.style.setProperty('--x', rg.value + '%'); });
+  // formulário -> WhatsApp
+  document.getElementById('form').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var f = ev.target, nome = f.nome.value.trim();
+    if (!nome){ f.nome.focus(); f.nome.setCustomValidity('Escreva seu nome'); f.nome.reportValidity(); return; }
+    f.nome.setCustomValidity('');
+    var t = 'Olá Nardo! Meu nome é ' + nome + ', sou de ' + f.cidade.value + '.\nQuero um orçamento de: ' + f.servico.value + '.' + (f.msg.value.trim() ? '\n' + f.msg.value.trim() : '');
+    window.open('https://wa.me/5522997277332?text=' + encodeURIComponent(t), '_blank', 'noopener');
+  });
+})();
+</script>
+</body>
+</html>
