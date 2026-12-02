@@ -16,7 +16,7 @@ BROWSERS = [r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe',
 EDGE = next(b for b in BROWSERS if os.path.exists(b))
 
 FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@500;600&family=IBM+Plex+Mono:wght@500&display=swap">'
-BASE = '''*{box-sizing:border-box;margin:0;padding:0}html,body{background:#fff}
+BASE = '''*{box-sizing:border-box;margin:0;padding:0}html,body{background:transparent}
 :root{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .pg{position:relative;overflow:hidden;break-after:page}
 .pg:last-child{break-after:auto}
@@ -250,8 +250,37 @@ GUIA = f'''<div class="pg">
 </div>'''
 
 
+# ---------------------------------------------------------------- PNGs da logo para o cliente (fundo transparente)
+CLARO = '--mk-roof:#F07F1A;--mk-n:#141C47;--wm:#141C47;--emp:#C9620A;--selo-frame:#141C47'
+BRANCO = '--mk-roof:#fff;--mk-n:#fff;--wm:#fff;--emp:#fff;--selo-frame:#fff'
+STACK = '<svg viewBox="0 0 414 430" style="width:100%;height:100%;{st}"><use href="#mk" x="79" y="0" width="256" height="256"/><use href="#wm" x="0" y="282" width="414" height="100"/><use href="#emp" x="0" y="404" width="414" height="26"/></svg>'
+LOGOS = [  # nome, w, h, fundo, svg
+    ('logo-horizontal-fundo-claro', 760, 256, 'transparent', '<svg viewBox="0 0 760 256" style="width:100%;height:100%;' + CLARO + '"><use href="#lock"/></svg>'),
+    ('logo-horizontal-fundo-azul', 880, 340, '#141C47', '<svg viewBox="-60 -42 880 340" style="width:100%;height:100%;' + NAVY + '"><use href="#lock" width="760" height="256"/></svg>'),
+    ('logo-horizontal-branca', 760, 256, 'transparent', '<svg viewBox="0 0 760 256" style="width:100%;height:100%;' + BRANCO + '"><use href="#lock"/></svg>'),
+    ('logo-empilhada-fundo-claro', 414, 430, 'transparent', STACK.format(st=CLARO)),
+    ('logo-empilhada-branca', 414, 430, 'transparent', STACK.format(st=BRANCO)),
+    ('selo', 256, 256, 'transparent', '<svg viewBox="0 0 256 256" style="width:100%;height:100%;' + CLARO + '"><use href="#selo"/></svg>'),
+    ('selo-fundo-azul', 320, 320, '#141C47', '<svg viewBox="-32 -32 320 320" style="width:100%;height:100%;' + NAVY + '"><use href="#selo" width="256" height="256"/></svg>'),
+    ('simbolo', 256, 256, 'transparent', '<svg viewBox="0 0 256 256" style="width:100%;height:100%;' + CLARO + '"><use href="#mk"/></svg>'),
+    ('foto-de-perfil-whatsapp-instagram', 360, 360, '#141C47', '<svg viewBox="-70 -62 396 396" style="width:100%;height:100%;' + NAVY + '"><use href="#mk" width="256" height="256"/></svg>'),
+]
+
+
+def logos():
+    for name, w, h, bg, svg in LOGOS:
+        css = f'html,body{{background:{bg}}}.pg{{width:{w}px;height:{h}px;background:{bg}}}'
+        p = os.path.join(OUT, 'tmp', name + '.html')
+        open(p, 'w', encoding='utf-8').write(doc(css, f'<div class="pg">{svg}</div>'))
+        scale = 3 if name != 'foto-de-perfil-whatsapp-instagram' else 3
+        run('--default-background-color=00000000', f'--force-device-scale-factor={scale}', f'--window-size={w},{h}',
+            f'--screenshot={os.path.join(OUT, "logos", name + ".png")}', url(p))
+
+
 def main():
     os.makedirs(os.path.join(OUT, 'tmp'), exist_ok=True)
+    os.makedirs(os.path.join(OUT, 'logos'), exist_ok=True)
+    logos()
     # cartão
     pdf('cartao-frente', CARD_CSS, [CARD_FRONT_FOIL])
     pdf('cartao-frente-sem-hot-stamping', CARD_CSS, [CARD_FRONT_FLAT])
